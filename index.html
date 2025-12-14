@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexaVerse - Digital Excellence</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600&family=Syne:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="templatemo-nexaverse.css">
+
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loader-ring"></div>
+        <div class="loading-text">Initializing Experience...</div>
+    </div>
+
+    <!-- Ambient Background -->
+    <div class="ambient-bg">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <!-- Grid Overlay -->
+    <div class="grid-overlay"></div>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Header -->
+        <div class="header" id="mainHeader">
+            <div class="logo">
+                <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#00f0ff"/>
+                            <stop offset="100%" style="stop-color:#ff00d4"/>
+                        </linearGradient>
+                    </defs>
+                    <polygon points="50,5 95,30 95,70 50,95 5,70 5,30" fill="none" stroke="url(#logoGradient)" stroke-width="2"/>
+                    <polygon points="50,20 80,37 80,63 50,80 20,63 20,37" fill="none" stroke="url(#logoGradient)" stroke-width="1.5" opacity="0.6"/>
+                    <circle cx="50" cy="50" r="12" fill="url(#logoGradient)" opacity="0.3"/>
+                    <circle cx="50" cy="50" r="6" fill="url(#logoGradient)"/>
+                </svg>
+            </div>
+            <h1 class="brand-name">BANDLAMUDI KRISHNA BHARATHI</h1>
+            <p class="tagline">PORTFOLIO</p>
+        </div>
+
+        <!-- Menu Grid -->
+        <div class="menu-grid" id="menuGrid">
+            <div class="menu-item initial-load" data-section="introduction">
+                <div class="menu-badge">AB</div>
+                <div class="menu-title">About</div>
+            </div>
+            <div class="menu-item initial-load" data-section="services">
+                <div class="menu-badge">PJ</div>
+                <div class="menu-title">Projects</div>
+            </div>
+            <div class="menu-item initial-load" data-section="gallery">
+                <div class="menu-badge">SK</div>
+                <div class="menu-title">Skills</div>
+            </div>
+            <div class="menu-item initial-load" data-section="testimonials">
+                <div class="menu-badge">WK</div>
+                <div class="menu-title">Work Experience</div>
+            </div>
+            <div class="menu-item initial-load" data-section="extracurricular">
+                <div class="menu-badge">CS</div>
+                <div class="menu-title">Certifications</div>
+            </div>
+            <div class="menu-item initial-load" data-section="contact">
+                <div class="menu-badge">CT</div>
+                <div class="menu-title">Contact</div>
+            </div>
+        </div>
+
+        <!-- Content Sections -->
+        <div id="contentArea">
+            <!-- Introduction Section -->
+            <div class="content-section" id="introduction">
+                <div class="section-header-small">
+                    <div class="small-logo">
+                        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="smallLogoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#00f0ff"/>
+                                    <stop offset="100%" style="stop-color:#ff00d4"/>
+                                </linearGradient>
+                            </defs>
+                            <polygon points="50,10 85,32 85,68 50,90 15,68 15,32" fill="none" stroke="url(#smallLogoGrad)" stroke-width="3"/>
+                            <circle cx="50" cy="50" r="10" fill="url(#smallLogoGrad)"/>
+                        </svg>
+                    </div>
+                    <div class="small-brand">
+                        <h3>KRISHNA BHARATHI</h3>
+                        <p>PORTFOLIO</p>
+                    </div>
+                </div>
+                <button class="back-btn" onclick="backToMenu()">← Back to Menu</button>
+                
+                <!-- Hero Banner -->
+                <div class="intro-hero">
+                    <div class="intro-hero-content">
+                        <!-- <span class="intro-badge">Est. 2020</span> -->
+                        <h1 class="intro-headline">About <br><span>Me</span></h1>
+                        <p class="intro-subtext">I’m a Computer Science undergraduate at VIT–AP with a strong interest in full-stack development, artificial intelligence, and problem-solving through technology. I enjoy building practical, user-focused applications—ranging from AI-powered systems to responsive web platforms—that create real impact.
+
+With hands-on experience in Python, Java, React, Node.js, and cloud technologies like AWS, I’ve worked on projects involving computer vision, generative AI, and full-stack development. I’m driven by continuous learning, clean system design, and turning complex ideas into efficient, scalable solutions.</p>
+                        <div class="intro-cta-group">
+                            <button class="intro-cta-primary">Scroll Down</button>
+                            <!-- <button class="intro-cta-secondary">Watch Showreel</button> -->
+                        </div>
+                    </div>
+                    <div class="intro-hero-visual">
+                        <div class="intro-floating-card card-1">
+                            <span class="card-icon">🚀</span>
+                            <span class="card-text">Innovative</span>
+                        </div>
+                        <div class="intro-floating-card card-2">
+                            <span class="card-icon">🧠</span>
+                            <span class="card-text">Analytical</span>
+                        </div>
+                        <div class="intro-floating-card card-3">
+                            <span class="card-icon">⚡</span>
+                            <span class="card-text">Impact-driven</span>
+                        </div>
+                        <!-- <div class="intro-floating-card card-3">
+                            <span class="card-icon">⚡</span>
+                            <span class="card-text">Impact-driven</span>
+                        </div> -->
+                        <div class="intro-orb"></div>
+                    </div>
+                </div>
+
+                <!-- Metrics Strip -->
+                <div class="intro-metrics">
+                    <div class="metric-item">
+                        <span class="metric-value" data-target="10">0</span>
+                        <span class="metric-suffix">+</span>
+                        <span class="metric-label">End-to-End Projects</span>
+                    </div>
+                    <div class="metric-divider"></div>
+                    <div class="metric-item">
+                        <span class="metric-value" data-target="2">0</span>
+                        <span class="metric-suffix"></span>
+                        <span class="metric-label">Production Internships</span>
+                    </div>
+                    <div class="metric-divider"></div>
+                    <div class="metric-item">
+                        <span class="metric-value" data-target="85">0</span>
+                        <span class="metric-suffix">%+</span>
+
+                        <span class="metric-label">AI Model Accuracy</span>
+                    </div>
+                    <div class="metric-divider"></div>
+                    <div class="metric-item">
+                        <span class="metric-value">100+</span>
+                        <span class="metric-label">Users Impacted</span>
+                    </div>
+                </div>
+
+                <!-- Core Values -->
+                <div class="intro-values">
+                    <div class="value-card">
+                        <div class="value-number">01</div>
+                        <h3>Problem-Driven Development</h3>
+                        <p>I build software by first understanding the real problem, then designing clean, scalable solutions using the right technologies—not just trendy ones.</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-number">02</div>
+                        <h3>AI + Full-Stack Focus</h3>
+                        <p>I specialize in combining AI systems with full-stack applications, turning models and algorithms into usable, real-world products.</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-number">03</div>
+                        <h3>Continuous Improvement</h3>
+                        <p>I believe in iterative development—building, testing, learning, and optimizing—until the solution is efficient, reliable, and user-friendly.</p>
+                    </div>
+                </div>
+
+                <!-- Tech Stack Preview -->
+                <div class="intro-tech">
+                    <p class="tech-label">Technologies I Master</p>
+                    <div class="tech-marquee">
+                        <div class="tech-track">
+                            <span class="tech-item">React</span>
+                            <span class="tech-item">Next.js</span>
+                            <span class="tech-item">Node.js</span>
+                            <span class="tech-item">Python</span>
+                            <span class="tech-item">TensorFlow</span>
+                            <span class="tech-item">AWS</span>
+                            <span class="tech-item">Flutter</span>
+                            <span class="tech-item">Figma</span>
+                            <span class="tech-item">React</span>
+                            <span class="tech-item">Next.js</span>
+                            <span class="tech-item">Node.js</span>
+                            <span class="tech-item">Python</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+        <!-- Services Section -->
+         <div class="content-section" id="services">
+            <div class="section-header-small">
+                <div class="small-logo">
+                    <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="smallLogoGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#00f0ff"/>
+                                <stop offset="100%" style="stop-color:#ff00d4"/>
+                            </linearGradient>
+                        </defs>
+                        <polygon points="50,10 85,32 85,68 50,90 15,68 15,32" fill="none" stroke="url(#smallLogoGrad2)" stroke-width="3"/>
+                        <circle cx="50" cy="50" r="10" fill="url(#smallLogoGrad2)"/>
+                    </svg>
+                </div>
+                <div class="small-brand">
+                    <h3>KRISHNA BHARATHI</h3>
+                    <p>PORTFOLIO</p>
+                </div>
+            </div>
+            <button class="back-btn" onclick="backToMenu()">← Back to Menu</button>
+            <div class="section-header">
+                <h2 class="section-title">My Projects</h2>
+                <p class="section-subtitle">Real-world projects showcasing AI, full-stack, and problem-solving skills</p>
+            </div>
+            <div class="tabs-container">
+                <div class="tab-buttons">
+                    <button class="tab-btn active" onclick="switchTab(this, 'development')">All</button>
+                    <button class="tab-btn" onclick="switchTab(this, 'design')">AI / ML</button>
+                    <button class="tab-btn" onclick="switchTab(this, 'consulting')">Full Stack</button>
+                    <!-- <button class="tab-btn" onclick="switchTab(this, 'support')">Visualization</button> -->
+                </div>
+                <div class="tab-content">
+                    <div class="tab-pane active" id="development">
+                        <div class="services-list">
+                            <div class="service-row">
+                                <div class="service-row-icon">
+                                    <img src="images/emotionai.png" alt="EmotionAI Project">
+                                </div>
+                                <div class="service-row-content">
+                                    <h4>EmotionAI – Facial Emotion Recognition</h4>
+                                    <span class="tech-stack">
+                                        Python · OpenCV · TensorFlow · Deep Learning
+                                    </span>
+                                    <p>
+                                        Real-time facial emotion recognition system achieving 85%+ accuracy,
+                                        used in 100+ sessions for mental health assessment and UX analysis.
+                                    </p>
+                                </div>
+                                <div class="service-row-arrow">→</div>
+                            </div>
+                            <div class="service-row">
+                                <div class="service-row-icon">
+                                    <img src="images/mediguidebot.png" alt="MediGuideBot Project">
+                                </div>
+                                <div class="service-row-content">
+                                    <h4>MediGuideBot – AI Medical Assistant</h4>
+                                    <span class="tech-stack">
+                                        Python · Generative AI · NLP · Hugging Face · Streamlit
+                                    </span>
+                                    <p>
+                                        AI-powered medical assistant that analyzes symptoms using LLMs,
+                                        achieving 90%+ precision across 200+ diagnostic cases.
+                                    </p>
+                                </div>
+                                <div class="service-row-arrow">→</div>
+                            </div>
+                            <div class="service-row">
+                                <div class="service-row-icon">
+                                    <img src="images/maze-solver.png" alt="Maze Solver Project">
+                                </div>
+                                <div class="service-row-content">
+                                    <h4>Maze Solver – Pathfinding Visualizer</h4>
+                                    <span class="tech-stack">
+                                        Python · Pygame · BFS · DFS · A* Algorithm
+                                    </span>
+                                    <p>
+                                        Interactive visualization tool for pathfinding algorithms,
+                                        helping 100+ students understand graph traversal concepts.
+                                    </p>
+                                </div>
+                                <div class="service-row-arrow">→</div>
+                            </div>
+                            <div class="service-row">
+                                <div class="service-row-icon">
+                                    <img src="images/prayana.png" alt="Maze Solver Project">
+                                </div>
+                                <div class="service-row-content">
+                                    <h4>Full-Stack Web App (Internship Project)</h4>
+                                    <span class="tech-stack">
+                                        React · Node.js · HTML5 · CSS
+                                    </span>
+                                    <p>
+                                        Developed authentication flows and integrated frontend-backend logic, reducing bounce rate by 25% and improving workflow efficiency by 40%.
+                                    </p>
+                                </div>
+                                <div class="service-row-arrow">→</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane" id="design">
+                        <div class="services-list">
+                            <div class="service-row">
+                                <div class="service-row-icon">
+                                    <img src="images/emotionai.png" alt="EmotionAI Project">
+                                </div>
+                                <div class="service-row-content">
+                                    <h4>EmotionAI – Facial Emotion Recognition</h4>
+                                    <span class="tech-stack">
+                                        Python · OpenCV · TensorFlow · Deep Learning
+                                    </span>
+                                    <p>
+                                        Real-time facial emotion recognition system achieving 85%+ accuracy,
+                                        used in 100+ sessions for mental health assessment and UX analysis.
+                                    </p>
+                                </div>
+                                <div class="service-row-arrow">→</div>
+                            </div>
+                            <div class="service-row">
+                                <div class="service-row-icon">
+                                    <img src="images/mediguidebot.png" alt="MediGuideBot Project">
+                                </div>
+                                <div class="service-row-content">
+                                    <h4>MediGuideBot – AI Medical Assistant</h4>
+                                    <span class="tech-stack">
+                                        Python · Generative AI · NLP · Hugging Face · Streamlit
+                                    </span>
+                                    <p>
+                                        AI-powered medical assistant that analyzes symptoms using LLMs,
+                                        achieving 90%+ precision across 200+ diagnostic cases.
+                                    </p>
+                                </div>
+                                <div class="service-row-arrow">→</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane" id="consulting">
+                        <div class="services-list">
+                            <div class="service-row">
+                                <div class="service-row-icon">
+                                    <img src="images/prayana.png" alt="Maze Solver Project">
+                                </div>
+                                <div class="service-row-content">
+                                    <h4>Full-Stack Web App (Internship Project)</h4>
+                                    <span class="tech-stack">
+                                        React · Node.js · HTML5 · CSS
+                                    </span>
+                                    <p>
+                                        Developed authentication flows and integrated frontend-backend logic, reducing bounce rate by 25% and improving workflow efficiency by 40%.
+                                    </p>
+                                </div>
+                                <div class="service-row-arrow">→</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                    <div class="tab-pane" id="support">
+                        <div class="services-list">
+                            <div class="service-row">
+                                <div class="service-row-icon">
+                                    <img src="images/247-support.jpg" alt="24/7 Support">
+                                </div>
+                                <div class="service-row-content">
+                                    <h4>24/7 Support</h4>
+                                    <p>Round-the-clock technical assistance and maintenance to keep your systems running smoothly.</p>
+                                </div>
+                                <div class="service-row-arrow">→</div>
+                            </div>
+                            <div class="service-row">
+                                <div class="service-row-icon">
+                                    <img src="images/training-center.jpg" alt="Training">
+                                </div>
+                                <div class="service-row-content">
+                                    <h4>Training & Workshops</h4>
+                                    <p>Empower your team with expert-led training sessions tailored to your technology stack.</p>
+                                </div>
+                                <div class="service-row-arrow">→</div>
+                            </div>
+                            <div class="service-row">
+                                <div class="service-row-icon">
+                                    <img src="images/managed-service.jpg" alt="Managed Services">
+                                </div>
+                                <div class="service-row-content">
+                                    <h4>Managed Services</h4>
+                                    <p>End-to-end management of your digital infrastructure for worry-free operations.</p>
+                                </div>
+                                <div class="service-row-arrow">→</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Gallery Section -->
+        <div class="content-section" id="gallery">
+            <div class="section-header-small">
+                <div class="small-logo">
+                <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="smallLogoGrad3" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#00f0ff"/>
+                            <stop offset="100%" style="stop-color:#ff00d4"/>
+                        </linearGradient>
+                    </defs>
+                    <polygon points="50,10 85,32 85,68 50,90 15,68 15,32" fill="none" stroke="url(#smallLogoGrad3)" stroke-width="3"/>
+                    <circle cx="50" cy="50" r="10" fill="url(#smallLogoGrad3)"/>
+                </svg>
+            </div>
+            <div class="small-brand">
+                <h3>KRISHNA BHARATHI</h3>
+                <p>PORTFOLIO</p>
+            </div>
+        </div>
+        <button class="back-btn" onclick="backToMenu()">← Back to Menu</button>
+        <div class="section-header">
+            <h2 class="section-title">MY SKILLS</h2>
+            <p class="section-subtitle">Technologies, tools, and domains I use to build real-world solutions</p>
+        </div>
+        <div class="filter-buttons">
+            <button class="filter-btn active" onclick="filterGallery('all', this)">All Skills</button>
+            <button class="filter-btn" onclick="filterGallery('languages', this)">Languages</button>
+            <button class="filter-btn" onclick="filterGallery('frontend', this)">Frontend</button>
+            <button class="filter-btn" onclick="filterGallery('backend', this)">Backend</button>
+            <button class="filter-btn" onclick="filterGallery('tools', this)">Tools & Frameworks</button>
+            <button class="filter-btn" onclick="filterGallery('technical', this)">Technical Skills</button>
+        </div>
+        <div class="gallery-grid slant-grid">
+            <div class="skill-card" data-category="languages">
+                <div class="skill-emoji">☕</div>
+                <h4>Java</h4>
+                <p>OOPS · Core Concepts</p>
+            </div>
+            <div class="skill-card" data-category="languages">
+                <div class="skill-emoji">🐍</div>
+                <h4>Python</h4>
+                <p>AI · Data Analysis</p>
+            </div>
+            <div class="skill-card" data-category="languages">
+                <div class="skill-emoji">💡</div>
+                <h4>C</h4>
+                <p>Procedural Programming</p>
+            </div>
+            <div class="skill-card" data-category="languages">
+                <div class="skill-emoji">🚀</div>
+                <h4>C++</h4>
+                <p>STL · Performance</p>
+            </div>
+            <div class="skill-card" data-category="languages">
+                <div class="skill-emoji">🗄️</div>
+                <h4>SQL</h4>
+                <p>Queries · Joins</p>
+            </div>
+            <!-- Frontend -->
+             <div class="skill-card" data-category="frontend">
+                <div class="skill-emoji">🌐</div>
+                <h4>HTML</h4>
+                <p>Semantic Markup</p>
+            </div>
+            <div class="skill-card" data-category="frontend">
+                <div class="skill-emoji">🎨</div>
+                <h4>CSS</h4>
+                <p>Responsive Design</p>
+            </div>
+            <div class="skill-card" data-category="frontend">
+                <div class="skill-emoji">⚡</div>
+                <h4>JavaScript</h4>
+                <p>ES6 · DOM</p>
+            </div>
+            <div class="skill-card" data-category="frontend">
+                <div class="skill-emoji">⚛️</div>
+                <h4>React</h4>
+                <p>Component-Based UI</p>
+            </div>
+            <!-- Backend -->
+            <div class="skill-card" data-category="backend">
+                <div class="skill-emoji">🧩</div>
+                <h4>Node.js</h4>
+                <p>APIs · Server Logic</p>
+            </div>
+            <!-- Tools -->
+             <div class="skill-card" data-category="tools">
+                <div class="skill-emoji">🐙</div>
+                <h4>GitHub</h4>
+                <p>Version Control</p>
+            </div>
+            <div class="skill-card" data-category="tools">
+                <div class="skill-emoji">📝</div>
+                <h4>VS Code</h4>
+                <p>Development IDE</p>
+            </div>
+            <div class="skill-card" data-category="tools">
+                <div class="skill-emoji">📰</div>
+                <h4>WordPress</h4>
+                <p>Plugins</p>
+            </div>
+            <div class="skill-card" data-category="tools">
+                <div class="skill-emoji">➡️</div>
+                <h4>Next.js</h4>
+                <p>React Framework</p>
+            </div>
+            <div class="skill-card" data-category="tools">
+                <div class="skill-emoji">☁️</div>
+                <h4>AWS</h4>
+                <p>EC2 · RDS · S3</p>
+            </div>
+            <div class="skill-card" data-category="tools">
+                <div class="skill-emoji">📐</div>
+                <h4>SDLC</h4>
+                <p>Development Process</p>
+            </div>
+            <!-- Technical Skills -->
+            <div class="skill-card" data-category="technical">
+                <div class="skill-emoji">🤖</div>
+                <h4>Artificial Intelligence</h4>
+                <p>ML · DL Systems</p>
+            </div>
+            <div class="skill-card" data-category="technical">
+                <div class="skill-emoji">📊</div>
+                <h4>Data Analysis</h4>
+                <p>Insights · Visualization</p>
+            </div>
+            <div class="skill-card" data-category="technical">
+                <div class="skill-emoji">🧠</div>
+                <h4>Data Structures & Algorithms</h4>
+                <p>BFS · DFS · A*</p>
+            </div>
+            <div class="skill-card" data-category="technical">
+                <div class="skill-emoji">🖼️</div>
+                <h4>Digital Image Processing</h4>
+                <p>Computer Vision</p>
+            </div>
+        </div>
+    </div>
+    <!-- Testimonials Section -->
+    <div class="content-section" id="testimonials">
+        <div class="section-header-small">
+            <div class="small-logo">
+                <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="smallLogoGrad4" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#00f0ff"/>
+                            <stop offset="100%" style="stop-color:#ff00d4"/>
+                        </linearGradient>
+                    </defs>
+                    <polygon points="50,10 85,32 85,68 50,90 15,68 15,32" fill="none" stroke="url(#smallLogoGrad4)" stroke-width="3"/>
+                    <circle cx="50" cy="50" r="10" fill="url(#smallLogoGrad4)"/>
+                </svg>
+            </div>
+            <div class="small-brand">
+                <h3>KRISHNA BHARATHI</h3>
+                <p>PORTFOLIO</p>
+            </div>
+        </div>
+        <button class="back-btn" onclick="backToMenu()">← Back to Menu</button>
+        <div class="section-header">
+            <h2 class="section-title">WORK EXPERIENCE</h2>
+            <p class="section-subtitle">Hands-on experience through internships and leadership roles</p>
+        </div>
+        <!-- Gulmahal Pvt Ltd -->
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <p class="testimonial-text">
+                    Developed and customized the company’s WordPress website with improved UI/UX and
+                    bouquet subscription features, resulting in a 15% increase in customer retention.
+                    Enhanced website security and optimized performance, leading to a 20% rise in user engagement.
+                </p>
+                <div class="testimonial-author">
+                    <div class="author-info">
+                        <h5>WordPress Development Intern</h5>
+                        <p>Gulmahal Pvt Ltd · Jul 2025 – Oct 2025</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Prayana Electric -->
+            <div class="testimonial-card">
+                <p class="testimonial-text">
+                    Designed responsive login and signup modules, reducing bounce rate by 25%.
+                    Integrated frontend and backend to build a full-stack web application,
+                    improving team workflow efficiency by 40%.
+                </p>
+                <div class="testimonial-author">
+                    <div class="author-info">
+                        <h5>Full Stack Web Development Intern</h5>
+                        <p>Prayana Electric · Nov 2024 – May 2025</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <p class="testimonial-text">
+                    Led sustainability-driven projects and coordinated 50+ members across campus initiatives.
+        Organized events and awareness drives, increasing student participation by 35%.
+                </p>
+                <div class="testimonial-author">
+                    <div class="author-info">
+                        <h5>President</h5>
+                        <p>Climate Change Action Initiative Club · 2024 – Present</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <p class="testimonial-text">
+                    Led the Computer Vision team in developing ML/DL-based applications and research prototypes.
+        Mentored junior members on image processing, CNNs, and project workflows.
+                </p>
+                <div class="testimonial-author">
+                    <div class="author-info">
+                        <h5>Co-Lead, Computer Vision Team</h5>
+                        <p>Machine Learning Club · 2023 – 2025</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+<!-- About Section -->
+    </div>
+    <div class="content-section" id="extracurricular">
+    <div class="section-header-small">
+        <div class="small-brand">
+            <h3>KRISHNA BHARATHI</h3>
+            <p>PORTFOLIO</p>
+        </div>
+    </div>
+
+    <button class="back-btn" onclick="backToMenu()">← Back to Menu</button>
+
+    <div class="section-header">
+        <h2 class="section-title">Certifications</h2>
+        <p class="section-subtitle">Learning, validated by certification.</p>
+    </div>
+    <div class="cert-timeline enhanced">
+
+    <div class="cert-item">
+        <div class="cert-dot"></div>
+        <div class="cert-card oracle">
+            <span class="cert-badge">ORACLE</span>
+            <h4>Generative AI</h4>
+            <p>LLMs, AI architecture, enterprise AI workflows</p>
+        </div>
+    </div>
+
+    <div class="cert-item">
+        <div class="cert-dot"></div>
+        <div class="cert-card ibm">
+            <span class="cert-badge">IBM</span>
+            <h4>Generative AI</h4>
+            <p>Prompt engineering, LLMs, applied AI systems</p>
+        </div>
+    </div>
+
+    <div class="cert-item">
+        <div class="cert-dot"></div>
+        <div class="cert-card ibm">
+            <span class="cert-badge">IBM</span>
+            <h4>AI Fundamentals</h4>
+            <p>Machine learning, neural networks, AI foundations</p>
+        </div>
+    </div>
+
+    <div class="cert-item">
+        <div class="cert-dot"></div>
+        <div class="cert-card microsoft">
+            <span class="cert-badge">MICROSOFT</span>
+            <h4>Python & Artificial Intelligence</h4>
+            <p>Python programming and AI problem-solving</p>
+        </div>
+    </div>
+
+    <div class="cert-item">
+        <div class="cert-dot"></div>
+        <div class="cert-card ibm">
+            <span class="cert-badge">Udemy</span>
+            <h4>Python for Data Science & Machine Learning</h4>
+            <p>Data analysis, machine learning models, real-world projects</p>
+        </div>
+    </div>
+
+    <div class="cert-item">
+        <div class="cert-dot"></div>
+        <div class="cert-card ibm">
+            <span class="cert-badge">AWS Academy</span>
+            <h4>Cloud Architecting</h4>
+            <p>Scalable cloud architecture, EC2, RDS, S3, deployment strategies</p>
+        </div>
+    </div>
+
+</div>
+</div>
+<!-- Contact Section -->
+    <div class="content-section" id="contact">
+    <div class="section-header-small">
+        <div class="small-logo">
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="smallLogoGrad6" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" style="stop-color:#00f0ff"/>
+                        <stop offset="100%" style="stop-color:#ff00d4"/>
+                    </linearGradient>
+                </defs>
+                <polygon points="50,10 85,32 85,68 50,90 15,68 15,32" fill="none" stroke="url(#smallLogoGrad6)" stroke-width="3"/>
+                <circle cx="50" cy="50" r="10" fill="url(#smallLogoGrad6)"/>
+            </svg>
+        </div>
+        <div class="small-brand">
+            <h3>KRISHNA BHARATHI</h3>
+            <p>PORTFOLIO</p>
+        </div>
+    </div>
+    <button class="back-btn" onclick="backToMenu()">← Back to Menu</button>
+    <div class="section-header">
+        <h2 class="section-title">Get in Touch</h2>
+        <p class="section-subtitle">Let's create something amazing together</p>
+    </div>
+    <div class="contact-grid">
+        <div class="contact-form">
+            <div class="form-group">
+                <input type="text" placeholder="Your Name">
+            </div>
+            <div class="form-group">
+                <input type="email" placeholder="Your Email">
+            </div>
+            <div class="form-group">
+                <input type="text" placeholder="Subject">
+            </div>
+            <div class="form-group">
+                <textarea placeholder="Your Message"></textarea>
+            </div>
+            <button class="submit-btn">Send Message</button>
+        </div>
+        <div class="contact-info">
+            <div class="contact-item">
+                <div class="contact-icon">📍</div>
+                <div class="contact-details">
+                    <h4>Location</h4>
+                    <p>Vijayawada, Andhra Pradesh, India.</p>
+                </div>
+            </div>
+            <div class="contact-item">
+                <div class="contact-icon">📧</div>
+                <div class="contact-details">
+                    <h4>Email</h4>
+                    <p>krishnabharathi.b228@gmail.com</p>
+                </div>
+            </div>
+            <div class="contact-item">
+                <div class="contact-icon">📞</div>
+                <div class="contact-details">
+                    <h4>Phone</h4>
+                    <p>6309065226</p>
+                </div> <!-- closes .contact-info -->
+            </div> <!-- closes .contact-grid -->
+        </div>        
+    </div> <!-- closes #contact -->
+
+</div> <!-- closes #contentArea -->
+</div> <!-- closes .container -->
+
+
+
+<script src="templatemo-nexa-scripts.js"></script>
+
+</body>
+</html>
